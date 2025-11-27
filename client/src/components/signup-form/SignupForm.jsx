@@ -27,7 +27,7 @@ function SignupForm() {
         console.log("Form values:", values);
 
         try {
-            const response = await axios.post("http://localhost:5000/register", {
+            const response = await axios.post("http://localhost:5000/api/signup", {
                 ...values,
                 token: captchaToken,
             });
